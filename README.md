@@ -1,6 +1,6 @@
 # C h a t G P T · 2026
 
-<img src="https://raw.githubusercontent.com/user-attachments/assets/7517c2a7-53e3-4f9e-a0e4-98ae0327f37f/1b4d293d-d1ae-4c07-ae7c-502a3a5f039a.png" width="60%" />
+<img src="https://i.ytimg.com/vi/H5FEV5isS_k/hq720.jpg" width="60%" />
 
 **C h a t G P T** is a utility for managing and utilizing access credentials for the OpenAI C h a t G P T platform.
 It offers functions for handling account information and streamlining access to C h a t G P T functionalities.
